@@ -1,0 +1,6 @@
+.vscode/
+TEST_CREDENTIALS.md
+compass-connections.json
+*.env
+node_modules/
+__pycache__/
